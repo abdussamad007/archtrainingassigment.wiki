@@ -14,7 +14,9 @@ Robert C. Martin describes it as:"_A class should have one, and only one, reason
 It is one of the basic principles most developers apply to build robust and maintainable software. You can not only apply it to classes, but also to _software components_ and _microservices_.
 
 **Why we need it? **
+
 It makes your software easier to implement and prevents unexpected side-effects of future changes.
+
 **What will happen if we don't use this principle?**
 
 ### **Open/Closed Principle**
